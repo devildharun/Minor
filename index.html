@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoltTrack - Daily Electricity Consumption Tracking System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <header class="navbar" id="navbar"></header>
+
+    <main class="container main-content">
+        <div id="flash-stack" class="flash-stack" aria-live="polite"></div>
+        <div id="app-view"></div>
+    </main>
+
+    <!-- Edit Consumption Entry Modal -->
+    <div id="edit-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="edit-modal-title">
+        <div class="modal-card card">
+            <div class="card-header">
+                <h2 id="edit-modal-title">Edit Consumption Record</h2>
+                <button type="button" class="btn btn-sm btn-outline" id="close-edit-modal" aria-label="Close modal">&times;</button>
+            </div>
+            <div id="edit-modal-error" class="alert alert-error hidden" role="alert"></div>
+            <form id="edit-modal-form" class="form-stack" novalidate></form>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="disclaimer">Costs are estimates and may differ from the actual electricity bill (taxes, slabs, and fixed charges are not included).</p>
+            <p class="footer-meta">Daily Electricity Consumption Tracking System</p>
+        </div>
+    </footer>
+
+    <script src="js/calc.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
